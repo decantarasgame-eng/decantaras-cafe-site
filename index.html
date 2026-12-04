@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#150F0B" />
+  <title>Decantaras Café — Alpha Android</title>
+  <meta name="description" content="Construa, cozinhe e transforme um pequeno bistrô no café mais amado da cidade. Baixe agora o Alpha para Android!" />
+
+  <!-- Open Graph / WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Decantaras Café — Alpha Android" />
+  <meta property="og:description" content="Baixe a versão Alpha do Decantaras Café para Android e ajude a moldar o jogo!" />
+  <meta property="og:image" content="https://decantarascafe.com.br/assets/og-share.webp" />
+  <meta property="og:url" content="https://decantarascafe.com.br/" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       TELA TRAVADA PARA PC (DESKTOP)
+       ========================================================= -->
+  <section id="desktop-gate" class="desktop-gate" aria-label="Versão para PC em breve">
+    <div class="desktop-gate__bg">
+      <img src="assets/hero-mobile.webp" alt="" class="js-art" data-placeholder="hero" />
+    </div>
+    <div class="desktop-gate__card">
+      <span class="pill pill--gold">Em breve para PC</span>
+      <h1 class="brand-title">Decantaras Café</h1>
+      <p class="desktop-gate__lead">
+        A versão para <strong>Windows / PC</strong> está em desenvolvimento e será lançada em breve!
+      </p>
+      <p class="desktop-gate__sub">
+        Enquanto isso, nosso <strong>Alpha de testes já está aberto para celulares e tablets Android</strong>. Aponte a câmera do seu celular para o QR Code abaixo:
+      </p>
+
+      <div class="qr-box">
+        <img id="desktop-qr" alt="QR Code para abrir Decantaras Café no celular" width="196" height="196" />
+        <span class="qr-box__url" id="desktop-qr-url">decantarascafe.com.br</span>
+      </div>
+
+      <div class="desktop-platforms">
+        <span class="mini-tag mini-tag--active">Android • Alpha aberto</span>
+        <span class="mini-tag">App Store • Em breve</span>
+        <span class="mini-tag">Windows PC • Em breve</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EXPERIÊNCIA PRINCIPAL (100% MOBILE & TABLET)
+       ========================================================= -->
+  <main id="mobile-app" class="mobile-app">
+
+    <!-- 1. HERO -->
+    <header class="hero">
+      <div class="hero__media">
+        <img
+          src="assets/hero-mobile.webp"
+          alt="Arte principal do jogo Decantaras Café"
+          class="hero__img js-art"
+          data-placeholder="hero"
+        />
+        <div class="placeholder-overlay" data-for="hero">
+          <span class="ph-badge">PLACEHOLDER • HERO MOBILE</span>
+          <strong>assets/hero-mobile.webp</strong>
+          <span>Proporção 9:16 &bull; 1080 &times; 1920 px</span>
+        </div>
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__topbar">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>ALPHA ABERTO</span>
+          <span class="status-sep">&bull;</span>
+          <span id="hero-version">v0.1.2</span>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">Bem-vindo ao bistrô</p>
+        <h1 class="hero__title">Decantaras Café</h1>
+        <p class="hero__tagline">
+          Cozinhe pratos artesanais, decore seu salão e transforme um pequeno café no ponto mais querido da cidade.
+        </p>
+
+        <!-- BLOCO DE DOWNLOAD (3 PLATAFORMAS) -->
+        <div class="download-stack">
+          <!-- Botão Principal: Android / Google Play -->
+          <a
+            id="apk-download-btn"
+            href="https://github.com/decantarasgame-eng/decantaras-cafe-releases/releases/latest"
+            class="btn-store btn-store--android"
+          >
+            <span class="btn-store__icon" aria-hidden="true">
+              <!-- Ícone Google Play -->
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a1.5 1.5 0 0 1-.61-1.209V3.023c0-.497.243-.94.609-1.209zm11.24 11.241l2.825 2.825-11.21 6.453 8.385-9.278zm3.78-1.91l2.587 1.49c.884.509.884 1.221 0 1.73l-2.587 1.49-3.077-2.855 3.077-1.855zM6.464 1.667l11.21 6.453-2.825 2.825-8.385-9.278z"/>
+              </svg>
+            </span>
+            <span class="btn-store__text">
+              <span class="btn-store__kicker">Baixar Alpha (APK)</span>
+              <span class="btn-store__label">Somente Android / Google Play</span>
+              <span class="btn-store__meta" id="apk-meta">Carregando versão mais recente...</span>
+            </span>
+            <span class="btn-store__arrow" aria-hidden="true">↓</span>
+          </a>
+
+          <!-- Linha com botões travados: App Store + Windows -->
+          <div class="locked-row">
+            <button type="button" class="btn-store btn-store--locked" disabled aria-disabled="true">
+              <span class="btn-store__icon" aria-hidden="true">
+                <!-- Ícone Apple -->
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/>
+                </svg>
+              </span>
+              <span class="btn-store__text">
+                <span class="btn-store__label">App Store</span>
+                <span class="locked-badge">🔒 Em breve</span>
+              </span>
+            </button>
+
+            <button type="button" class="btn-store btn-store--locked" disabled aria-disabled="true">
+              <span class="btn-store__icon" aria-hidden="true">
+                <!-- Ícone Windows -->
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor">
+                  <path d="M3 5.45L10.94 4.35V11.5H3V5.45ZM11.96 4.21L21 3V11.5H11.96V4.21ZM3 12.5H10.94V19.65L3 18.55V12.5ZM11.96 12.5H21V21L11.96 19.79V12.5Z"/>
+                </svg>
+              </span>
+              <span class="btn-store__text">
+                <span class="btn-store__label">Windows</span>
+                <span class="locked-badge">🔒 Em breve</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <p class="hero__note">
+          Disponível exclusivamente para <strong>Android</strong> nesta fase Alpha.
+        </p>
+      </div>
+    </header>
+
+    <!-- 2. DESTAQUES DO JOGO (3 CARDS ILUSTRADOS 4:3) -->
+    <section class="section" id="destaques">
+      <div class="section__head">
+        <span class="section__eyebrow">O que te espera</span>
+        <h2 class="section__title">A vida no seu café</h2>
+      </div>
+
+      <div class="feature-list">
+        <article class="feature-card">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/feature-cozinha.webp" alt="Cozinha e preparo de pratos" class="js-art" data-placeholder="feat1" />
+            <div class="placeholder-overlay" data-for="feat1">
+              <span class="ph-badge">CARD 1 • COZINHA</span>
+              <strong>assets/feature-cozinha.webp</strong>
+              <span>Proporção 4:3 &bull; 1200 &times; 900 px</span>
+            </div>
+          </div>
+          <div class="feature-card__body">
+            <h3>Cozinhe pratos artesanais</h3>
+            <p>
+              Domine os fogões, prepare receitas frescas no ponto certo e mantenha sua cozinha impecável para atender cada cliente.
+            </p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/feature-decoracao.webp" alt="Decoração do salão do café" class="js-art" data-placeholder="feat2" />
+            <div class="placeholder-overlay" data-for="feat2">
+              <span class="ph-badge">CARD 2 • DECORAÇÃO</span>
+              <strong>assets/feature-decoracao.webp</strong>
+              <span>Proporção 4:3 &bull; 1200 &times; 900 px</span>
+            </div>
+          </div>
+          <div class="feature-card__body">
+            <h3>Decore do seu jeito</h3>
+            <p>
+              Escolha mesas, balcões, iluminação e detalhes aconchegantes para dar personalidade única ao seu espaço.
+            </p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/feature-equipe.webp" alt="Equipe e atendimento do café" class="js-art" data-placeholder="feat3" />
+            <div class="placeholder-overlay" data-for="feat3">
+              <span class="ph-badge">CARD 3 • EQUIPE</span>
+              <strong>assets/feature-equipe.webp</strong>
+              <span>Proporção 4:3 &bull; 1200 &times; 900 px</span>
+            </div>
+          </div>
+          <div class="feature-card__body">
+            <h3>Monte sua equipe</h3>
+            <p>
+              Contrate garçonetes e caixa, ganhe moedas DK, evolua equipamentos e acompanhe o movimento crescer.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. GALERIA DESLIZÁVEL (CARROSSEL) -->
+    <section class="section" id="galeria">
+      <div class="section__head">
+        <span class="section__eyebrow">Por dentro do jogo</span>
+        <h2 class="section__title">Galeria</h2>
+        <p class="section__hint">Deslize para o lado e toque para ampliar</p>
+      </div>
+
+      <div class="gallery-track" role="region" aria-label="Galeria de imagens do jogo">
+        <button type="button" class="gallery-item" data-lightbox-src="assets/gallery-1.webp" data-lightbox-caption="Salão principal do Decantaras Café">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/gallery-1.webp" alt="Galeria 1 — Salão principal" class="js-art" data-placeholder="gal1" />
+            <div class="placeholder-overlay" data-for="gal1">
+              <span class="ph-badge">GALERIA 1</span>
+              <strong>assets/gallery-1.webp</strong>
+              <span>Proporção 4:3 &bull; 1280 &times; 960 px</span>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item" data-lightbox-src="assets/gallery-2.webp" data-lightbox-caption="Cozinha em pleno movimento">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/gallery-2.webp" alt="Galeria 2 — Cozinha" class="js-art" data-placeholder="gal2" />
+            <div class="placeholder-overlay" data-for="gal2">
+              <span class="ph-badge">GALERIA 2</span>
+              <strong>assets/gallery-2.webp</strong>
+              <span>Proporção 4:3 &bull; 1280 &times; 960 px</span>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item" data-lightbox-src="assets/gallery-3.webp" data-lightbox-caption="Clientes chegando para o almoço">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/gallery-3.webp" alt="Galeria 3 — Clientes" class="js-art" data-placeholder="gal3" />
+            <div class="placeholder-overlay" data-for="gal3">
+              <span class="ph-badge">GALERIA 3</span>
+              <strong>assets/gallery-3.webp</strong>
+              <span>Proporção 4:3 &bull; 1280 &times; 960 px</span>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="gallery-item" data-lightbox-src="assets/gallery-4.webp" data-lightbox-caption="Detalhes e personalização do café">
+          <div class="media-frame ratio-4-3">
+            <img src="assets/gallery-4.webp" alt="Galeria 4 — Personalização" class="js-art" data-placeholder="gal4" />
+            <div class="placeholder-overlay" data-for="gal4">
+              <span class="ph-badge">GALERIA 4</span>
+              <strong>assets/gallery-4.webp</strong>
+              <span>Proporção 4:3 &bull; 1280 &times; 960 px</span>
+            </div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. COMO INSTALAR O APK (3 PASSOS) -->
+    <section class="section" id="instalar">
+      <div class="section__head">
+        <span class="section__eyebrow">Rápido e seguro</span>
+        <h2 class="section__title">Como instalar o APK</h2>
+      </div>
+
+      <ol class="steps">
+        <li class="step-card">
+          <span class="step-num">1</span>
+          <div>
+            <h3>Baixe o arquivo</h3>
+            <p>Toque no botão <strong>Baixar Alpha (APK)</strong> no topo da página e aguarde o download concluir.</p>
+          </div>
+        </li>
+        <li class="step-card">
+          <span class="step-num">2</span>
+          <div>
+            <h3>Abra o APK baixado</h3>
+            <p>Toque na notificação de download concluído ou abra a pasta <em>Downloads</em> do seu Android.</p>
+          </div>
+        </li>
+        <li class="step-card">
+          <span class="step-num">3</span>
+          <div>
+            <h3>Permita a instalação</h3>
+            <p>Se o Android pedir, ative <strong>“Instalar apps desconhecidos”</strong> para o seu navegador e toque em <strong>Instalar</strong>.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 5. NOTAS DA VERSÃO & FEEDBACK -->
+    <section class="section" id="versao">
+      <div class="release-card">
+        <div class="release-card__top">
+          <span class="pill pill--gold" id="release-tag">v0.1.2</span>
+          <span class="release-date" id="release-date">Última build Alpha</span>
+        </div>
+        <h2 class="release-card__title" id="release-name">Decantaras Café — Alpha</h2>
+        <p class="release-card__body" id="release-notes">
+          Esta é uma versão de testes iniciais. Seu feedback ajuda diretamente a melhorar o jogo antes do lançamento oficial!
+        </p>
+
+        <div class="release-card__actions">
+          <a id="apk-download-btn-secondary" href="https://github.com/decantarasgame-eng/decantaras-cafe-releases/releases/latest" class="btn-solid">
+            Baixar versão mais recente
+          </a>
+          <a href="#feedback" id="feedback-btn" class="btn-outline" onclick="alert('Substitua este link pelo seu grupo de WhatsApp, Discord ou formulário de feedback!'); return false;">
+            Enviar feedback / reportar bug
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+      <p class="footer__brand">Decantaras Café</p>
+      <p class="footer__copy">Versão Alpha de testes &bull; Android</p>
+      <p class="footer__copy">App Store (iOS) e Windows (PC) em breve.</p>
+    </footer>
+  </main>
+
+  <!-- LIGHTBOX PARA AMPLIAR IMAGENS DA GALERIA -->
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Fechar imagem">&times;</button>
+    <img id="lightbox-img" src="" alt="" class="lightbox__img" />
+    <p id="lightbox-caption" class="lightbox__caption"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -150,6 +150,36 @@
       </div>
     </header>
 
+    <!-- 1.5 CÓDIGOS DE CONVITE ALPHA (AO VIVO DO SERVIDOR) -->
+    <section class="section" id="convites">
+      <div class="invites-box">
+        <div class="invites-box__head">
+          <div>
+            <span class="section__eyebrow">Acesso Closed Alpha</span>
+            <h2 class="section__title">Códigos de Convite</h2>
+          </div>
+          <button type="button" id="invites-refresh-btn" class="btn-refresh" aria-label="Atualizar lista de códigos">
+            ↻ Atualizar
+          </button>
+        </div>
+
+        <p class="invites-box__desc">
+          Copie um código disponível abaixo e informe ao criar sua conta dentro do jogo. A lista atualiza automaticamente conforme os convites são resgatados.
+        </p>
+
+        <div class="invites-summary">
+          <span class="pill pill--gold" id="invites-counter">Carregando vagas...</span>
+        </div>
+
+        <div id="invites-list" class="invites-list" aria-live="polite">
+          <div class="invites-loading">
+            <span class="spinner" aria-hidden="true"></span>
+            <span>Conectando ao servidor para buscar os códigos disponíveis...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 2. DESTAQUES DO JOGO (3 CARDS ILUSTRADOS 4:3) -->
     <section class="section" id="destaques">
       <div class="section__head">

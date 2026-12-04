@@ -545,6 +545,168 @@ body.is-desktop .desktop-gate {
 }
 
 /* =========================================================
+   1.5 CÓDIGOS DE CONVITE ALPHA
+   ========================================================= */
+
+.invites-box {
+  background: linear-gradient(160deg, #2A1D15 0%, #1B120D 100%);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 18px;
+  box-shadow: var(--shadow);
+}
+
+.invites-box__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.invites-box__desc {
+  margin: 0 0 14px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.invites-summary {
+  margin-bottom: 14px;
+}
+
+.btn-refresh {
+  flex-shrink: 0;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--cream);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.btn-refresh:active {
+  transform: scale(0.96);
+}
+
+.invites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.invite-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(46, 158, 91, 0.38);
+}
+
+.invite-row--used {
+  background: rgba(0, 0, 0, 0.22);
+  border-color: var(--border-soft);
+  opacity: 0.76;
+}
+
+.invite-row__info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.invite-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--cream);
+}
+
+.invite-row--used .invite-code {
+  text-decoration: line-through;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.invite-status {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #7EE8A8;
+}
+
+.invite-row--used .invite-status {
+  color: var(--gold);
+}
+
+.btn-copy-code {
+  flex-shrink: 0;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #1D130C;
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  border: none;
+  border-radius: 10px;
+  padding: 9px 14px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.2s ease;
+}
+
+.btn-copy-code:active {
+  transform: scale(0.96);
+}
+
+.btn-copy-code.is-copied {
+  color: #FFFFFF;
+  background: linear-gradient(135deg, var(--android-a), var(--android-b));
+}
+
+.invite-used-pill {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border-soft);
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.invites-loading,
+.invites-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid rgba(230, 169, 70, 0.25);
+  border-top-color: var(--gold);
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* =========================================================
    2. CARDS DE DESTAQUES
    ========================================================= */
 
